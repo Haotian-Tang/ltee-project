@@ -1,6 +1,7 @@
 # LTEE variant calling
 
 [![Reproduce](https://github.com/Haotian-Tang/ltee-project/actions/workflows/reproduce.yml/badge.svg)](https://github.com/Haotian-Tang/ltee-project/actions/workflows/reproduce.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24535153.svg)](https://doi.org/10.5281/zenodo.24535153)
 
 Variant calling on three *E. coli* clones from population Ara-3 of Richard
 Lenski's Long-Term Evolution Experiment, sampled at 5,000, 15,000 and 50,000
@@ -38,6 +39,11 @@ Quarto report. Software comes from `pixi.lock`; settings are in
 `config/config.yaml` and samples in `metadata/samples.tsv`. Raw data is
 read-only, outputs are rebuilt and neither is stored in Git. Reproduce CI
 checks the same workflow from a fresh Linux clone on each push and PR.
+
+Pixi may print `Skipped running the post-link scripts` for Graphviz/GTK
+packages. This warning alone does not mean reproduction failed; check the
+command's exit status and the generated report. If optional Graphviz SVG
+rendering fails, see the setup note in [citation instructions](docs/citation.md).
 
 Other entry points:
 
@@ -117,12 +123,23 @@ record](metadata/README.md) describe the fields and source verification.
 recreates the primary outputs. Code and the locked software specification
 are available in this repository.
 
+The released software is archived on Zenodo as
+[**v1.0.1, DOI: 10.5281/zenodo.24535153**](https://doi.org/10.5281/zenodo.24535153),
+published on 2026-11-25. This permanent source archive corresponds to
+[GitHub release v1.0.1](https://github.com/Haotian-Tang/ltee-project/releases/tag/v1.0.1),
+commit `3dea2457c8261b12a747606d04cd741f387609db`. To reproduce that exact
+snapshot, run `git switch --detach v1.0.1` after cloning and before installing.
+The DOI identifies that frozen version; later documentation updates on
+`main` do not change it. Data identifiers are listed above, and the pinned
+container image and saved archive are described in [containers/README.md](containers/README.md).
+
 ## Repository contents
 
 See [docs/structure.md](docs/structure.md) for folder rules and all task
 entry points, and [the workflow graph](docs/rulegraph.svg) for dependencies.
 Each folder has a README. [Software versions](docs/software-versions.txt)
 record both environments; `pixi.lock` records exact packages per platform.
+[Lesson 12 checks](docs/lesson12-checks.md) record the release, peer review and final verification.
 
 ## Cite
 

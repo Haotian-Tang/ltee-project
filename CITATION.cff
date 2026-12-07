@@ -10,7 +10,9 @@ authors:
 repository-code: "https://github.com/Haotian-Tang/ltee-project"
 url: "https://github.com/Haotian-Tang/ltee-project"
 license: MIT
-version: 0.1.0
+version: 1.0.1
+date-released: "2026-11-25"
+doi: "10.5281/zenodo.24535153"
 keywords:
   - reproducibility
   - variant calling

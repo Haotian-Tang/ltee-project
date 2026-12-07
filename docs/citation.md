@@ -2,9 +2,17 @@
 
 `CITATION.cff` identifies this software project and references the original
 Tenaillon et al. (2016) study. It uses Haotian Tang's supplied name and email.
-No ORCID is asserted because none was supplied. The template's
-`date-released` is omitted until an actual release is made in lesson 12;
-the existing project version remains 0.1.0.
+No ORCID is asserted because none was supplied. The citation describes the
+archived **v1.0.1** release, published on **2026-11-25**, with version DOI
+[10.5281/zenodo.24535153](https://doi.org/10.5281/zenodo.24535153).
+Its title, author, license, version and date were checked against the
+[public Zenodo record](https://zenodo.org/records/24535153).
+
+Use that version DOI when citing these exact results. The separate concept
+DOI, [10.5281/zenodo.24535152](https://doi.org/10.5281/zenodo.24535152), groups
+all versions. Documentation changes on `main` do not alter the archived
+release; future analysis corrections should use a new tag, release and
+version DOI. The existing tag and archive are retained.
 
 From the project root, validate and generate citations with the same tool
 version used in CI:
