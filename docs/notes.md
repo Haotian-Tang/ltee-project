@@ -134,3 +134,11 @@ succeeded. Snakemake reused up-to-date outputs; Quarto executed the report
 again. Variant counts remain 10, 25 and 775, and complete VCF records match
 across the existing Snakemake, shell and Nextflow outputs. This follow-up
 changes documentation only.
+
+## 2026-12-07 - Lesson 12 closeout
+
+Added the verified Zenodo v1.0.1 DOI, release date and citation metadata.
+Locked installation, CFF validation, report execution and both complete-VCF
+comparisons passed; the course checker now reports 20/20. The source ZIP
+matches the existing release tag. [Final checks](lesson12-checks.md) record
+peer feedback, the temporary missing-helper exercise and the phase checklist.

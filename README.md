@@ -139,6 +139,7 @@ See [docs/structure.md](docs/structure.md) for folder rules and all task
 entry points, and [the workflow graph](docs/rulegraph.svg) for dependencies.
 Each folder has a README. [Software versions](docs/software-versions.txt)
 record both environments; `pixi.lock` records exact packages per platform.
+[Lesson 12 checks](docs/lesson12-checks.md) record the release, peer review and final verification.
 
 ## Cite
 
